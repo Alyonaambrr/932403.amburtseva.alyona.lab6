@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Об авторе — Конвертер температур</title>
+  <meta name="theme-color" content="#101725">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" type="image/png" href="/icon-192.png">
+  <script src="/register-worker.js" defer></script>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="shell">
+    <nav aria-label="Основная навигация">
+      <a href="/">Конвертер температур</a>
+      <a href="/about" aria-current="page">Об авторе</a>
+    </nav>
+  </header>
+  <main class="shell about-layout">
+    <article class="about-content">
+      <h1>Об авторе</h1>
+      <p class="about-lead">Лабораторная работа по веб-разработке. Вариант 16 — конвертер температур.</p>
+      <h2>Как работает конвертер</h2>
+      <p>Приложение переводит температуру между градусами Цельсия (°C), градусами Фаренгейта (°F) и кельвинами (K). Форму можно использовать и офлайн после первого открытия сайта.</p>
+      <h2>Пример запроса к API</h2>
+      <p>Параметр <code>value</code> задаёт температуру, <code>from</code> — исходную единицу, <code>to</code> — целевую.</p>
+      <p><a href="/api/temp?value=25&amp;from=C&amp;to=F"><code>GET /api/temp?value=25&amp;from=C&amp;to=F</code></a></p>
+      <pre><code>{"value":25,"from":"C","to":"F","result":77}</code></pre>
+      <p>При неверной единице или невалидном значении сервер возвращает HTTP 400.</p>
+      <p><a href="/">Открыть конвертер</a></p>
+    </article>
+    <aside class="about-author" aria-labelledby="author-name">
+      <h2 id="author-name">Амбурцева Алёна</h2>
+      <p>Группа 932403</p>
+    </aside>
+  </main>
+</body>
+</html>
